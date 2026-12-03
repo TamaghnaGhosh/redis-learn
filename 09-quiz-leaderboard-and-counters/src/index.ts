@@ -71,6 +71,7 @@ app.get("/leaderboard/:userId/rank", route(async (req, res) => {
 }));
 
 const PORT = Number(process.env.PORT) || 3000;
+
 app.listen(PORT, () => {
     console.log(`Quiz leaderboard API is running at http://localhost:${PORT}`);
 });
